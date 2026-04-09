@@ -1,11 +1,11 @@
-# 🩺 BUSI Breast Ultrasound Classification — Assignment 3
+# BUSI Breast Ultrasound Classification — Assignment 3
 ## Depthwise Separable Convolutions & MobileNetV2
 
 Built on **Assignment 2** (ResNet50 transfer learning). This assignment focuses on **proper loss function design**, ELU activation, and computationally efficient architectures using DSC.
 
 ---
 
-## 📌 Assignment Focus
+## Assignment Focus
 - Satisfy all **3 desirable properties of a loss function**
 - Prove **no vanishing gradient** through ELU + MobileNetV2 residual connections
 - **Part A:** Replace standard conv head with DSC — observe the loss
@@ -13,7 +13,7 @@ Built on **Assignment 2** (ResNet50 transfer learning). This assignment focuses 
 
 ---
 
-## 🗂️ Dataset — BUSI (780 images, masks excluded)
+## Dataset — BUSI (780 images, masks excluded)
 
 | Class | Images | Class Weight |
 |---|---|---|
@@ -25,7 +25,7 @@ Built on **Assignment 2** (ResNet50 transfer learning). This assignment focuses 
 
 ---
 
-## 🔑 Core Theory
+## Core Theory
 
 ### Loss Function — Categorical Cross-Entropy (satisfies all 3 properties)
 | Property | Proof |
@@ -41,7 +41,7 @@ Built on **Assignment 2** (ResNet50 transfer learning). This assignment focuses 
 
 ---
 
-## 📋 Results
+## Results
 
 ### Part A — ResNet50 + DSC Head + ELU
 
@@ -73,7 +73,7 @@ The +1 ensures gradient ≥ 1 — cannot vanish regardless of depth
 
 ---
 
-## 📊 Final Comparison
+## Final Comparison
 
 | Model | Accuracy | Macro F1 | Trainable Params |
 |---|---|---|---|
@@ -85,7 +85,7 @@ The +1 ensures gradient ≥ 1 — cannot vanish regardless of depth
 
 ---
 
-## 🚀 How to Run
+## How to Run
 
 1. Open `BUSI_DSC_MobileNet_ASSN3.ipynb` in **Google Colab**
 2. Set Runtime → **GPU (T4)**
@@ -94,7 +94,7 @@ The +1 ensures gradient ≥ 1 — cannot vanish regardless of depth
 
 ---
 
-## 📁 Files
+## Files
 
 | File | Description |
 |---|---|
